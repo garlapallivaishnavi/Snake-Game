@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="phone-shell" aria-label="Retro inspired snake game">
+    <section class="screen-wrap">
+      <div class="screen-topline">
+        <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand">RETRO SNAKE</span>
+        <span class="battery" aria-hidden="true"><b></b></span>
+      </div>
+
+      <div class="scoreboard" aria-live="polite">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">High</span>
+          <strong id="highScore">0</strong>
+        </div>
+        <div>
+          <span class="label">Speed</span>
+          <strong id="speedLabel">Medium</strong>
+        </div>
+      </div>
+
+      <div class="game-frame">
+        <canvas id="gameCanvas" width="480" height="480" aria-label="Snake game board"></canvas>
+        <div id="overlay" class="overlay">
+          <h1 id="overlayTitle">Snake</h1>
+          <p id="overlayText">Press any key to start</p>
+          <p class="hint">Eat the glow dot. Avoid walls and yourself.</p>
+        </div>
+      </div>
+
+      <div class="controls-panel">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty" aria-label="Choose difficulty">
+          <option value="slow">Slow</option>
+          <option value="medium" selected>Medium</option>
+          <option value="fast">Fast</option>
+        </select>
+        <button id="pauseButton" type="button">Pause</button>
+        <button id="restartButton" type="button">Restart</button>
+      </div>
+
+      <p class="footer-help">Arrow keys move | P pauses | Space restarts after game over</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
